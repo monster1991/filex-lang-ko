@@ -1,0 +1,56 @@
+# filex 한국어 언어팩 · Korean language pack
+
+[설치 파일 다운로드](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json) · [번역 원본](translations/ko.json) · [용어집](GLOSSARY.md) · [English](#english)
+
+[filex](https://github.com/BRF-Tech/filex)의 관리자 페이지, 파일 탐색기, 공유 페이지 및 서버 메시지를 한국어로 사용할 수 있는 커뮤니티 언어팩입니다. 설치에 필요한 파일은 **filex-app.json** 하나입니다.
+
+| 항목 | 내용 |
+|---|---|
+| 언어팩 | lang-ko · 0.3.1 |
+| 기준 카탈로그 | filex 0.71.0 |
+| 한국어 적용 대상 | 7,853개 중 7,276개 등록 (92.65%) |
+| 영어로 표시되는 미번역 항목 | 577개 |
+| 요청 권한 | 없음 |
+
+## 설치 및 업데이트
+
+1. 위의 설치 파일 링크를 마우스 오른쪽 버튼으로 클릭해 **다른 이름으로 링크 저장**을 선택합니다. 파일 이름은 `filex-app.json`으로 유지합니다.
+2. 플랫폼 관리자로 관리자 페이지의 **Plugins → Apps**를 엽니다.
+3. 처음 설치할 때는 **Install → Files**에서 JSON 파일을 선택합니다. 이미 사용 중이면 기존 파일을 백업하고 한국어 언어팩 행의 **Upgrade**를 선택합니다.
+4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
+5. 언어 메뉴에서 **한국어**를 선택합니다.
+
+0.3.1은 테넌트 관리자 추가, 사용자 소속 조회 및 테넌트 이동 시 권한 변경 안내 등 0.71.0에서 추가된 24개 항목을 포함합니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다. 검증기 통과는 번역 내용이나 실제 화면 표시를 보증하지 않습니다.
+
+## 번역 제안
+
+[Issues](https://github.com/monster1991/filex-lang-ko/issues)에 사용 중인 filex 및 언어팩 버전, 화면 위치, 현재 문구와 제안하는 문구를 남겨 주세요. 화면을 첨부할 때는 계정, 서버 주소, 파일명 등 민감한 정보를 가려 주세요.
+
+## English
+
+This community-maintained Korean pack is based on [filex-lang-template](https://github.com/BRF-Tech/filex-lang-template). It covers the file explorer, admin interface, public pages and server messages. The installable manifest contains translations only and requests no permissions.
+
+Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json). In **Admin → Plugins → Apps**, install it from **Files** or upgrade the existing `lang-ko` entry. Select **한국어** in the language picker.
+
+### Review status
+
+Version 0.3.1 covers **7,276 of 7,853 applicable keys** in the filex 0.71.0 catalogue. All 24 strings added since 0.70.1 are included. The remaining 577 fall back to English. The validator counts 114 unchanged values, including protocol names and formatting patterns. Coverage counts populated keys. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
+
+### Contributing
+
+Edit [translations/ko.json](translations/ko.json) and rebuild the manifest. Use the [glossary](GLOSSARY.md) for terminology. Preserve placeholders and code spans. Empty values are intentional for untranslated text and plural forms that Korean does not use. The validator excludes those unused forms from its coverage count.
+
+With Node.js 20 or newer, run the following from the repository root.
+
+```sh
+npm install --no-audit --no-fund
+node scripts/pack.mjs next 20
+node scripts/pack.mjs build
+npm run validate
+```
+
+The scripts also work without npm dependencies using the built-in syntax checker. Installing dependencies enables the Vue message compiler. To compare with a newer filex release, run `node scripts/pack.mjs sync --from vX.Y.Z` and review the changed strings before rebuilding.
+
+### License
+
+[MIT](LICENSE). Thanks to BRF Teknoloji and the filex contributors for the language pack template and validators.
