@@ -18,6 +18,7 @@ Use polite 합니다 and 하세요 for messages and concise nouns or action phra
 | Editor | 편집기 | Application |
 | Owner | 소유자 | Access level |
 | Audit log | 감사 로그 | Administration |
+| File activity | 파일 활동 | File operations |
 | Restore | 복원 | Trash or version |
 | Revoke access | 접근 권한 회수 | Permissions |
 | End-to-end encryption | 종단 간 암호화 | E2EE |
