@@ -6,9 +6,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 0.4.0 |
-| 기준 카탈로그 | filex 0.72.0 |
-| 한국어 적용 대상 | 7,903개 중 7,326개 등록 (92.70%) |
+| 언어팩 | lang-ko · 0.5.0 |
+| 기준 카탈로그 | filex 0.73.2 |
+| 한국어 적용 대상 | 7,917개 중 7,340개 등록 (92.71%) |
 | 영어로 표시되는 미번역 항목 | 577개 |
 | 요청 권한 | 없음 |
 
@@ -20,7 +20,7 @@
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
 
-0.4.0은 파일 활동 로그와 편집기 저장 오류 등 신규 문구 50개를 추가하고 감사 권한 설명을 수정했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다. 검증기 통과는 번역 내용이나 실제 화면 표시를 보증하지 않습니다.
+0.5.0은 0.4.0의 파일 활동 로그 번역을 유지하고 허용 이메일 도메인, 그룹의 소속 테넌트, 썸네일 글꼴 관련 신규 문구 14개를 모두 추가했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다. 검증기 통과는 번역 내용이나 실제 화면 표시를 보증하지 않습니다.
 
 ## 번역 제안
 
@@ -34,7 +34,7 @@ Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-la
 
 ### Review status
 
-Version 0.4.0 covers **7,326 of 7,903 applicable keys** in the filex 0.72.0 catalogue. All 50 new strings since 0.71.0 are included, along with the updated audit permission description. The remaining 577 fall back to English. The validator counts 120 unchanged values, including protocol names and formatting patterns. Coverage counts populated keys. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
+Version 0.5.0 covers **7,340 of 7,917 applicable keys** in the filex 0.73.2 catalogue. All 14 new strings since 0.72.0 are included, covering allowed email domains, group scope and thumbnail font support. File activity translations from 0.4.0 are retained. The remaining 577 fall back to English. The validator counts 120 unchanged values, including protocol names and formatting patterns. Coverage counts populated keys. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
 
 ### Contributing
 

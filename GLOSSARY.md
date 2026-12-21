@@ -7,6 +7,7 @@ Use polite 합니다 and 하세요 for messages and concise nouns or action phra
 | Tenant | 테넌트 | Organization |
 | Platform operator | 플랫폼 운영자 | Platform-wide authority |
 | Tenant administrator | 테넌트 관리자 | One tenant |
+| Allowed email domains | 허용 이메일 도메인 | Tenant account policy |
 | Realm | 인증 영역 | Sign-in namespace |
 | Identity provider | 인증 제공자 | Authentication |
 | Storage | 저장소 | Mounted storage |
