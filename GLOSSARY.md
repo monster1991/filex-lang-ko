@@ -23,6 +23,7 @@ Use polite 합니다 and 하세요 for messages and concise nouns or action phra
 | Restore | 복원 | Trash or version |
 | Revoke access | 접근 권한 회수 | Permissions |
 | End-to-end encryption | 종단 간 암호화 | E2EE |
+| Vault | 보관함 | Encrypted file vault |
 | Two-factor authentication | 2단계 인증 | Sign-in |
 | Sync | 동기화 | Files |
 | Trash | 휴지통 | Deleted items |

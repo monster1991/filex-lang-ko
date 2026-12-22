@@ -6,10 +6,10 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 0.5.0 |
+| 언어팩 | lang-ko · 1.0.0 |
 | 기준 카탈로그 | filex 0.73.2 |
-| 한국어 적용 대상 | 7,917개 중 7,340개 등록 (92.71%) |
-| 영어로 표시되는 미번역 항목 | 577개 |
+| 한국어 적용 대상 | 7,917개 중 7,917개 등록 (100%) |
+| 영어로 표시되는 미번역 항목 | 0개 |
 | 요청 권한 | 없음 |
 
 ## 설치 및 업데이트
@@ -20,7 +20,9 @@
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
 
-0.5.0은 0.4.0의 파일 활동 로그 번역을 유지하고 허용 이메일 도메인, 그룹의 소속 테넌트, 썸네일 글꼴 관련 신규 문구 14개를 모두 추가했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다. 검증기 통과는 번역 내용이나 실제 화면 표시를 보증하지 않습니다.
+1.0.0에서 네트워크 드라이브 연결 안내, 종단 간 암호화, 문서 저장 충돌 알림 등 남아 있던 577개 문구를 번역했습니다. 보관함(Vault) 용어도 통일했습니다.
+
+100%는 filex 0.73.2의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
 
 ## 번역 제안
 
@@ -34,19 +36,19 @@ Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-la
 
 ### Review status
 
-Version 0.5.0 covers **7,340 of 7,917 applicable keys** in the filex 0.73.2 catalogue. All 14 new strings since 0.72.0 are included, covering allowed email domains, group scope and thumbnail font support. File activity translations from 0.4.0 are retained. The remaining 577 fall back to English. The validator counts 120 unchanged values, including protocol names and formatting patterns. Coverage counts populated keys. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
+Version 1.0.0 covers **7,917 of 7,917 applicable keys** in the filex 0.73.2 catalogue. It adds the remaining 577 messages, including connection guides, end-to-end encryption prompts and document save conflicts. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
 
 ### Contributing
 
-Edit [translations/ko.json](translations/ko.json) and rebuild the manifest. Use the [glossary](GLOSSARY.md) for terminology. Preserve placeholders and code spans. Empty values are intentional for untranslated text and plural forms that Korean does not use. The validator excludes those unused forms from its coverage count.
+Edit [translations/ko.json](translations/ko.json) and rebuild the manifest. Use the [glossary](GLOSSARY.md) for terminology. Preserve placeholders and code spans. Empty values in this release are plural forms that Korean does not use. The validator excludes those unused forms from its coverage count.
 
 With Node.js 20 or newer, run the following from the repository root.
 
 ```sh
 npm install --no-audit --no-fund
-node scripts/pack.mjs next 20
 node scripts/pack.mjs build
 npm run validate
+node scripts/validate.mjs filex-app.json --complete
 ```
 
 The scripts also work without npm dependencies using the built-in syntax checker. Installing dependencies enables the Vue message compiler. To compare with a newer filex release, run `node scripts/pack.mjs sync --from vX.Y.Z` and review the changed strings before rebuilding.
