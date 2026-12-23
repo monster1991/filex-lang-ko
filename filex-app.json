@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "lang-ko",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "label": {
     "en": "Korean language pack",
     "ko": "한국어 언어팩"
