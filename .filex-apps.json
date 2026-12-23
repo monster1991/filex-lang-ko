@@ -1,0 +1,28 @@
+{
+  "publisher": "monster1991",
+  "summary": {
+    "en": "A Korean language pack for filex, covering the admin panel, file manager, sharing pages, and server messages."
+  },
+  "description": "docs/STORE.md",
+  "icon": "assets/icon.png",
+  "screenshots": [
+    {
+      "path": "assets/screenshots/login.png",
+      "caption": {
+        "en": "filex login page"
+      }
+    },
+    {
+      "path": "assets/screenshots/dashboard.png",
+      "caption": {
+        "en": "admin dashboard page"
+      }
+    },
+    {
+      "path": "assets/screenshots/information.png",
+      "caption": {
+        "en": "system information page"
+      }
+    }
+  ]
+}
