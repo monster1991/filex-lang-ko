@@ -6,7 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 1.0.0 |
+| 언어팩 | lang-ko · 1.0.1 |
 | 기준 카탈로그 | filex 0.73.2 |
 | 한국어 적용 대상 | 7,917개 중 7,917개 등록 (100%) |
 | 영어로 표시되는 미번역 항목 | 0개 |
@@ -19,6 +19,8 @@
 3. 처음 설치할 때는 **Install → Files**에서 JSON 파일을 선택합니다. 이미 사용 중이면 기존 파일을 백업하고 한국어 언어팩 행의 **Upgrade**를 선택합니다.
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
+
+1.0.1에서 filex 앱스토어 등록을 위한 메타데이터, 아이콘 및 한국어 적용 화면을 추가했습니다. 번역 내용은 1.0.0과 동일합니다.
 
 1.0.0에서 네트워크 드라이브 연결 안내, 종단 간 암호화, 문서 저장 충돌 알림 등 남아 있던 577개 문구를 번역했습니다. 보관함(Vault) 용어도 통일했습니다.
 
@@ -35,6 +37,8 @@ This community-maintained Korean pack is based on [filex-lang-template](https://
 Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json). In **Admin → Plugins → Apps**, install it from **Files** or upgrade the existing `lang-ko` entry. Select **한국어** in the language picker.
 
 ### Review status
+
+Version 1.0.1 adds filex App Store listing metadata, an icon, and screenshots. Translation content remains unchanged from version 1.0.0.
 
 Version 1.0.0 covers **7,917 of 7,917 applicable keys** in the filex 0.73.2 catalogue. It adds the remaining 577 messages, including connection guides, end-to-end encryption prompts and document save conflicts. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
 
