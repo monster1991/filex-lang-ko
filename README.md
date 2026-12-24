@@ -6,7 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 1.1.0 |
+| 언어팩 | lang-ko · 1.1.1 |
 | 기준 카탈로그 | filex 0.74.1 |
 | 한국어 적용 대상 | 7,969개 중 7,969개 등록 (100%) |
 | 영어로 표시되는 미번역 항목 | 0개 |
@@ -21,6 +21,8 @@
 3. 처음 설치할 때는 **Install → Files**에서 JSON 파일을 선택합니다. 이미 사용 중이면 기존 파일을 백업하고 한국어 언어팩 행의 **Upgrade**를 선택합니다.
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
+
+1.1.1에서는 감사 로그의 2단계 인증 등록 시작과 완료를 구분하고 생성 및 비활성화 문구를 수정했습니다.
 
 1.1.0에서 테넌트별 앱 설정, 감사 로그, 설치 메시지, 버전 복원 안내 등 52개 문구를 추가했습니다. 권한과 키 관리 용어를 통일하고 비밀번호 재설정 완료 메시지를 바로잡았습니다.
 
@@ -44,7 +46,7 @@ Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-la
 
 Version 1.0.1 adds filex App Store listing metadata, an icon, and screenshots. Translation content remains unchanged from version 1.0.0.
 
-Version 1.1.0 covers **7,969 of 7,969 applicable keys** in the filex 0.74.1 catalogue. It adds 52 messages for tenant app settings, audit logs, installation and version restoration. It also clarifies revocation actions and password reset feedback. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
+Version 1.1.1 clarifies two-factor enrollment, creation and deactivation events in the audit log. Version 1.1.0 covers **7,969 of 7,969 applicable keys** in the filex 0.74.1 catalogue. It adds 52 messages for tenant app settings, audit logs, installation and version restoration. It also clarifies revocation actions and password reset feedback. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
 
 ### Contributing
 
