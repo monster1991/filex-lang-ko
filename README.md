@@ -6,13 +6,15 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 1.0.1 |
-| 기준 카탈로그 | filex 0.73.2 |
-| 한국어 적용 대상 | 7,917개 중 7,917개 등록 (100%) |
+| 언어팩 | lang-ko · 1.1.0 |
+| 기준 카탈로그 | filex 0.74.1 |
+| 한국어 적용 대상 | 7,969개 중 7,969개 등록 (100%) |
 | 영어로 표시되는 미번역 항목 | 0개 |
 | 요청 권한 | 없음 |
 
 ## 설치 및 업데이트
+
+[공식 앱스토어](https://apps.filex.sh/apps/lang-ko)에서 심사가 완료된 버전을 설치할 수 있습니다. 직접 설치하려면 아래 단계를 따르세요.
 
 1. 위의 설치 파일 링크를 마우스 오른쪽 버튼으로 클릭해 **다른 이름으로 링크 저장**을 선택합니다. 파일 이름은 `filex-app.json`으로 유지합니다.
 2. 플랫폼 관리자로 관리자 페이지의 **Plugins → Apps**를 엽니다.
@@ -20,11 +22,13 @@
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
 
+1.1.0에서 테넌트별 앱 설정, 감사 로그, 설치 메시지, 버전 복원 안내 등 52개 문구를 추가했습니다. 권한과 키 관리 용어를 통일하고 비밀번호 재설정 완료 메시지를 바로잡았습니다.
+
 1.0.1에서 filex 앱스토어 등록을 위한 메타데이터, 아이콘 및 한국어 적용 화면을 추가했습니다. 번역 내용은 1.0.0과 동일합니다.
 
 1.0.0에서 네트워크 드라이브 연결 안내, 종단 간 암호화, 문서 저장 충돌 알림 등 남아 있던 577개 문구를 번역했습니다. 보관함(Vault) 용어도 통일했습니다.
 
-100%는 filex 0.73.2의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
+100%는 filex 0.74.1의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
 
 ## 번역 제안
 
@@ -40,7 +44,7 @@ Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-la
 
 Version 1.0.1 adds filex App Store listing metadata, an icon, and screenshots. Translation content remains unchanged from version 1.0.0.
 
-Version 1.0.0 covers **7,917 of 7,917 applicable keys** in the filex 0.73.2 catalogue. It adds the remaining 577 messages, including connection guides, end-to-end encryption prompts and document save conflicts. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
+Version 1.1.0 covers **7,969 of 7,969 applicable keys** in the filex 0.74.1 catalogue. It adds 52 messages for tenant app settings, audit logs, installation and version restoration. It also clarifies revocation actions and password reset feedback. Coverage counts populated keys. Protocol names, product names, command syntax, sample addresses and formatting patterns may match the original. The translation is AI-assisted and full human and in-app review is pending. Feedback is welcome, especially on tenant administration, file access and recovery messages.
 
 ### Contributing
 

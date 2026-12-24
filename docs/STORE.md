@@ -13,8 +13,8 @@ and administrators.
 
 ## Translation coverage
 
-- Based on filex 0.73.2
-- 7,917 / 7,917 applicable translation keys covered (100%)
+- Based on filex 0.74.1
+- 7,969 / 7,969 applicable translation keys covered (100%)
 - No additional permissions required
 
 Translations are maintained with the help of AI
