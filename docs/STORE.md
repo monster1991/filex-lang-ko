@@ -6,6 +6,7 @@ and administrators.
 ## Features
 
 - Korean translations for the admin panel
+- Desktop and mobile app messages
 - File manager and file operations
 - Sharing pages and notifications
 - Server messages and error messages
@@ -13,8 +14,8 @@ and administrators.
 
 ## Translation coverage
 
-- Based on filex 0.74.1
-- 7,969 / 7,969 applicable translation keys covered (100%)
+- Based on filex 0.75.1
+- 9,089 / 9,089 applicable translation keys covered (100%)
 - No additional permissions required
 
 Translations are maintained with the help of AI
@@ -26,7 +27,7 @@ filex를 한국어로 사용할 수 있도록 제작한
 커뮤니티 한국어 언어팩입니다.
 
 관리자 페이지, 파일 탐색기, 공유 페이지,
-알림 및 서버 메시지 등을 한국어로 제공합니다.
+데스크톱 및 모바일 앱, 알림과 서버 메시지 등을 한국어로 제공합니다.
 
 실제 사용 환경에서의 테스트를 바탕으로
 자연스럽고 일관된 한국어 표현을 위해

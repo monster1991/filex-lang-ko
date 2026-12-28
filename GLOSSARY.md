@@ -34,3 +34,10 @@ Use polite 합니다 and 하세요 for messages and concise nouns or action phra
 | Two-factor authentication | 2단계 인증 | Sign-in |
 | Sync | 동기화 | Files |
 | Trash | 휴지통 | Deleted items |
+
+| Term | Korean | Context |
+|---|---|---|
+| Files On-Demand | 주문형 파일 | Windows |
+| Search by meaning | 의미 검색 | AI search |
+| Tag suggestions | 태그 추천 | AI search |
+| Confirm email address | 이메일 주소 확인 | Account |
