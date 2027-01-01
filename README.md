@@ -6,9 +6,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 1.3.0 |
-| 기준 카탈로그 | filex 0.76.1 |
-| 한국어 적용 대상 | 9,896개 중 9,896개 등록 (100%) |
+| 언어팩 | lang-ko · 1.3.1 |
+| 기준 카탈로그 | filex 0.76.3 |
+| 한국어 적용 대상 | 9,914개 중 9,914개 등록 (100%) |
 | 영어로 표시되는 미번역 항목 | 0개 |
 | 요청 권한 | 없음 |
 
@@ -22,6 +22,8 @@
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
 
+1.3.1에서는 filex 0.76.3의 폴더 키 교체 경고, 이전 버전 및 휴지통 항목의 복원 거부 사유, 최근 파일 표시 설정, 2단계 인증 코드 재사용 안내와 저장 실패 메시지를 번역했습니다.
+
 1.3.0에서는 filex 0.76.1의 시점 복원(Rewind), 저장소 사용 현황, 보호 기간, 자동화 규칙, 공동 편집 및 마운트 알림을 번역했습니다. 카탈로그에서 추가된 851개 키와 원문이 바뀐 81개 키를 검토하고 삭제된 29개 키를 제외했습니다.
 
 1.2.0에서는 filex 0.75.1 카탈로그에 맞춰 한국어 문구 1,121개를 추가하고 원문이 바뀐 16개를 검토했습니다. 데스크톱과 모바일 앱, 문서 잠금, 이메일 주소 확인, 2단계 인증 초기화, AI 검색 및 Nextcloud 가져오기 안내를 포함합니다.
@@ -34,7 +36,7 @@
 
 1.0.0에서 네트워크 드라이브 연결 안내, 종단 간 암호화, 문서 저장 충돌 알림 등 남아 있던 577개 문구를 번역했습니다. 보관함(Vault) 용어도 통일했습니다.
 
-100%는 filex 0.76.1의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
+100%는 filex 0.76.3의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
 
 ## 번역 제안
 
@@ -47,6 +49,8 @@ This community-maintained Korean pack is based on [filex-lang-template](https://
 Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json). In **Admin → Apps and plugins → Apps**, install it from **Files** or upgrade the existing `lang-ko` entry. Select **한국어** in the language picker.
 
 ### Review status
+
+Version 1.3.1 covers all 9,914 applicable strings for filex 0.76.3. It includes key replacement warnings, restore checks, recent files preferences, two-factor authentication and failed writes. In-app review is pending.
 
 Version 1.3.0 covers all 9,896 applicable strings for filex 0.76.1, including Rewind, Storage space, protection periods, rules, collaborative editing and drive notifications. In-app review is pending.
 
