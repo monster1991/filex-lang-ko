@@ -6,9 +6,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 언어팩 | lang-ko · 1.2.0 |
-| 기준 카탈로그 | filex 0.75.1 |
-| 한국어 적용 대상 | 9,089개 중 9,089개 등록 (100%) |
+| 언어팩 | lang-ko · 1.3.0 |
+| 기준 카탈로그 | filex 0.76.1 |
+| 한국어 적용 대상 | 9,896개 중 9,896개 등록 (100%) |
 | 영어로 표시되는 미번역 항목 | 0개 |
 | 요청 권한 | 없음 |
 
@@ -17,10 +17,12 @@
 [공식 앱스토어](https://apps.filex.sh/apps/lang-ko)에서 심사가 완료된 버전을 설치할 수 있습니다. 직접 설치하려면 아래 단계를 따르세요.
 
 1. 위의 설치 파일 링크를 마우스 오른쪽 버튼으로 클릭해 **다른 이름으로 링크 저장**을 선택합니다. 파일 이름은 `filex-app.json`으로 유지합니다.
-2. 플랫폼 관리자로 관리자 페이지의 **Plugins → Apps**를 엽니다.
+2. 플랫폼 관리자로 관리자 페이지의 **Apps and plugins → Apps**를 엽니다.
 3. 처음 설치할 때는 **Install → Files**에서 JSON 파일을 선택합니다. 이미 사용 중이면 기존 파일을 백업하고 한국어 언어팩 행의 **Upgrade**를 선택합니다.
 4. 이름이 `lang-ko`이고 요청 권한이 없는지 확인한 뒤 설치합니다.
 5. 언어 메뉴에서 **한국어**를 선택합니다.
+
+1.3.0에서는 filex 0.76.1의 시점 복원(Rewind), 저장소 사용 현황, 보호 기간, 자동화 규칙, 공동 편집 및 마운트 알림을 번역했습니다. 카탈로그에서 추가된 851개 키와 원문이 바뀐 81개 키를 검토하고 삭제된 29개 키를 제외했습니다.
 
 1.2.0에서는 filex 0.75.1 카탈로그에 맞춰 한국어 문구 1,121개를 추가하고 원문이 바뀐 16개를 검토했습니다. 데스크톱과 모바일 앱, 문서 잠금, 이메일 주소 확인, 2단계 인증 초기화, AI 검색 및 Nextcloud 가져오기 안내를 포함합니다.
 
@@ -32,7 +34,7 @@
 
 1.0.0에서 네트워크 드라이브 연결 안내, 종단 간 암호화, 문서 저장 충돌 알림 등 남아 있던 577개 문구를 번역했습니다. 보관함(Vault) 용어도 통일했습니다.
 
-100%는 filex 0.75.1의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
+100%는 filex 0.76.1의 한국어 적용 대상 키에 모두 값이 있다는 뜻입니다. 프로토콜명, 제품명, 명령어, 주소 예시와 서식 등은 원문을 유지했습니다. AI의 도움을 받아 번역했으며 실제 화면과 문맥에 대한 검수는 진행 중입니다.
 
 ## 번역 제안
 
@@ -42,9 +44,11 @@
 
 This community-maintained Korean pack is based on [filex-lang-template](https://github.com/BRF-Tech/filex-lang-template). It covers the file explorer, admin interface, public pages, desktop and mobile apps, and server messages. The installable manifest contains translations only and requests no permissions.
 
-Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json). In **Admin → Plugins → Apps**, install it from **Files** or upgrade the existing `lang-ko` entry. Select **한국어** in the language picker.
+Download [filex-app.json](https://raw.githubusercontent.com/monster1991/filex-lang-ko/main/filex-app.json). In **Admin → Apps and plugins → Apps**, install it from **Files** or upgrade the existing `lang-ko` entry. Select **한국어** in the language picker.
 
 ### Review status
+
+Version 1.3.0 covers all 9,896 applicable strings for filex 0.76.1, including Rewind, Storage space, protection periods, rules, collaborative editing and drive notifications. In-app review is pending.
 
 Version 1.2.0 covers all 9,089 applicable strings for filex 0.75.1. It adds 1,121 Korean messages and reviews 16 revised source strings. The pack includes the mobile and desktop catalogues. Rendering on devices still needs testing.
 

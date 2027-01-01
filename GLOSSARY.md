@@ -41,3 +41,6 @@ Use polite 합니다 and 하세요 for messages and concise nouns or action phra
 | Search by meaning | 의미 검색 | AI search |
 | Tag suggestions | 태그 추천 | AI search |
 | Confirm email address | 이메일 주소 확인 | Account |
+| Rewind | 시점 복원 | Recovery |
+| Storage space | 저장소 사용 현황 | Admin |
+| Protection period | 보호 기간 | Recovery |

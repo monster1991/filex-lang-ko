@@ -7,6 +7,7 @@ and administrators.
 
 - Korean translations for the admin panel
 - Desktop and mobile app messages
+- Rewind, storage space, data protection and rules
 - File manager and file operations
 - Sharing pages and notifications
 - Server messages and error messages
@@ -14,8 +15,8 @@ and administrators.
 
 ## Translation coverage
 
-- Based on filex 0.75.1
-- 9,089 / 9,089 applicable translation keys covered (100%)
+- Based on filex 0.76.1
+- 9,896 / 9,896 applicable translation keys covered (100%)
 - No additional permissions required
 
 Translations are maintained with the help of AI
